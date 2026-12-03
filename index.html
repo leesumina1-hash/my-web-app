@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>내 웹 애플리케이션</title>
+  <style>
+    /* 여백 없이 화면 전체를 꽉 채우도록 설정 */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #ffffff;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <!-- Google Apps Script 웹 앱 연결 -->
+  <iframe 
+    src="https://script.google.com/macros/s/AKfycbzXakLI5-Lp1riSfCfv7FIoXRSNiOw2TIYvKBzEvwzTYFN9NDQDPT4fb_j4XgdasnC0/exec" 
+    allow="geolocation; microphone; camera; midi; encrypted-media; clipboard-read; clipboard-write"
+    allowfullscreen
+  ></iframe>
+</body>
+</html>
